@@ -15,5 +15,10 @@ Students attending three of the seminar-workshops over the course of the year wi
   * Workshop: Saturday, October 15 from 10am-5pm with Derek Watkins, New York Times
   * [[Transparency Mapping Prerequisites 2016]]
 
+### **[[Virtual Reality]]**
+  * Seminar: Friday, November 18 at 5pm with Raney Aronson-Rath, Executive Producer at FRONTLINE, PBS
+  * Workshop: Saturday, November 19 from 10am-5pm with Marcelle Hopkins, New York Times & Matt MacVey, CUNY
+  * [[Virtual Reality Prerequisites 2016]]
+
 
 
