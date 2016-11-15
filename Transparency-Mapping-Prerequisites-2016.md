@@ -1,4 +1,4 @@
-Brown Institute Transparency Workshop on Mappping
+Brown Institute Transparency Workshop on Mapping
 -------------------------------
 
 ### Derek Watkins, The New York Times
