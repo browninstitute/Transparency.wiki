@@ -59,6 +59,7 @@ This tutorial will walk you through the installation of the following pieces of 
 1. Go to http://www.adobe.com/products/premiere.html?promoid=KFOIK and click on _Free Trial_
 ![Pr_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_1.jpg)
 2. Sign in with your Adobe ID. Click Sign Up to create an Adobe ID, if you do not have an existing one.
+(Don't worry if you have already completed a 1-week trial with the Adobe Suite, you will be working in groups.)
 <br> 
 ![Pr_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_3_.png)
 3. Locate and launch the "CreativeCloudInstaller.dmg" file.
