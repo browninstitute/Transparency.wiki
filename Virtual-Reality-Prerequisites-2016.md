@@ -61,8 +61,7 @@ This tutorial will walk you through the installation of the following pieces of 
 ![Pr_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_1.jpg)
 2. Sign in with your Adobe ID. Click Sign Up to create an Adobe ID, if you do not have an existing one.
 (_Please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please come see Michael Krisch 9am-12pm Tuesday-Thursday for assistance._) 
-![Pr_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_3.png)
-![Pr_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_2.png)
+![Pr_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_3_.png)
 3. Locate and launch the "CreativeCloudInstaller.dmg" file.
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/cc_download_mac.jpg" width="400px" height="auto"><br>
 4. Double-click the Creative Cloud installer icon and follow the instructions.
