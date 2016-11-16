@@ -66,7 +66,7 @@ This tutorial will walk you through the installation of the following pieces of 
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/cc_download_mac.jpg" width="400px" height="auto"><br>
 4. Double-click the Creative Cloud installer icon and follow the instructions.
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/cc_installer_mac.jpg" width="400px" height="auto"><br>
-4. Install Premiere Pro. The Creative Cloud desktop app will open automatically. Once you sign in, Premiere Pro will download. 
+4. Install Premiere Pro. The Creative Cloud desktop app will open automatically.
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/premiere_mac_en.jpg" width="400px" height="auto"><br>
 </br>
 
