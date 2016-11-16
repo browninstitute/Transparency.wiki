@@ -15,19 +15,21 @@ If you have any issues with this, don't hesitate to contact [David Riordan](mail
 # Overview
 This tutorial will walk you through the installation of the following pieces of software:
 * [Ricoh Theta desktop app](https://theta360.com/en/support/download/) - RICOH THETA is a camera that shoots everything in 360 degrees. A spherical image or movie can be easily taken in one shot. The camera can be freely moved and viewed 360 degrees, and edited and shared. With Ricoh Theta desktop app you can view and share your footage.
-* [iPhone app for Theta](https://itunes.apple.com/us/app/id1023254741) - You can use the smartphone app to shoot, view and share images from your smartphone.
+* [iPhone app for Theta](https://itunes.apple.com/us/app/id1023254741) - You can use Theta smartphone app to shoot, view and share images from your smartphone.
 * [GoPro VR player](http://www.kolor.com/gopro-vr-player/download/) - GoPro VR Player is a 360-degree video & photo player for desktop computers: watch 360° videos locally with professional playback features.
-* [Premier](http://www.adobe.com/products/premiere.html?promoid=KFOIK) - Adobe Illustrator is a paid application, although a free 1-week trial is available through Adobe. Typically, we focus our teaching around open-source tools. Unfortunately, open-source competitors fall short in a lot of the exercises we will take you through on Saturday. Adobe Illustrator is installed on the Journalism School's lab computers, so you can use what you learned even without buying Illustrator for your laptop. So, prior to the workshop, please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please come see Michael Krisch 9am-12pm Tuesday-Thursday for assistance.
+* [Premiere](http://www.adobe.com/products/premiere.html?promoid=KFOIK) - Adobe Premiere is a paid application, although a free 1-week trial is available through Adobe. Typically, we focus our teaching around open-source tools. Unfortunately, open-source competitors fall short in a lot of the exercises we will take you through on Saturday. Adobe Illustrator is installed on the Journalism School's lab computers, so you can use what you learned even without buying Premiere for your laptop. So, prior to the workshop, please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please contact us.
 
 # Instructions for Mac   
-## Part 1: Installing Google Earth Pro on a Mac
-1. Go to https://www.google.com/earth/download/gep/agree.html
-2. Click _Agree and Download_ circled in red to begin the download
-![Google Earth Pro 1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_02.png)
-3. Locate and open the GoogleEarthProMac-Intel.dmg file, double-click to open the installer.  
-![Google Earth Pro 3_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_04_1.png)
+## Part 1: Installing Ricoh Theta desktop app on a Mac
+1. Go to https://theta360.com/en/support/download/
+2. Click Download in red to begin the download
+![Theta_desktop_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Theta_desktop_1.jpg)
+3. Locate and open the SphericalViewer.dmg file, double-click to open the installer.  
+![Theta_desktop_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Theta_desktop_2.png)
 4. Follow the steps to install the software.
-![Google Earth Pro 3_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_05_1.png)
+![Theta_desktop_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Theta_desktop_3.png)
+![Theta_desktop_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Theta_desktop_4.png)
+![Theta_desktop_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Theta_desktop_5.png)
 
 ## Part 2: Installing QGIS on a Mac
 1. Go to http://www.qgis.org/en/site/forusers/download.html and download QGIS for your platform.
