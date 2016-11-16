@@ -14,8 +14,8 @@ If you have any issues with this, don't hesitate to contact [David Riordan](mail
 
 # Overview
 This tutorial will walk you through the installation of the following pieces of software:
-* [Ricoh Theta desktop app](https://theta360.com/en/support/download/) - RICOH THETA is a camera that shoots everything in 360 degrees. A spherical image or movie can be easily taken in one shot. The camera can be freely moved and viewed 360 degrees, and edited and shared. With Ricoh Theta desktop app you can view and share your footage.
-* [iPhone app for Theta](https://itunes.apple.com/us/app/id1023254741) - You can use Theta smartphone app to shoot, view and share images from your smartphone.
+* [RICOH THETA desktop app](https://theta360.com/en/support/download/) - RICOH THETA is a camera that shoots everything in 360 degrees. A spherical image or movie can be easily taken in one shot. The camera can be freely moved and viewed 360 degrees, and edited and shared. With Ricoh Theta desktop app you can view and share your footage.
+* [RICOH THETA smartphone app](https://itunes.apple.com/us/app/id1023254741) - You can use Theta smartphone app to shoot, view and share images from your smartphone.
 * [GoPro VR player](http://www.kolor.com/gopro-vr-player/download/) - GoPro VR Player is a 360-degree video & photo player for desktop computers: watch 360° videos locally with professional playback features.
 * [Premiere](http://www.adobe.com/products/premiere.html?promoid=KFOIK) - Adobe Premiere is a paid application, although a free 1-week trial is available through Adobe. Typically, we focus our teaching around open-source tools. Unfortunately, open-source competitors fall short in a lot of the exercises we will take you through on Saturday. Adobe Illustrator is installed on the Journalism School's lab computers, so you can use what you learned even without buying Premiere for your laptop. So, prior to the workshop, please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please contact us.
 
@@ -31,25 +31,24 @@ This tutorial will walk you through the installation of the following pieces of 
 ![Theta_desktop_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Theta_desktop_4.png)
 ![Theta_desktop_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Theta_desktop_5.png)
 
-## Part 2: Installing QGIS on a Mac
-1. Go to http://www.qgis.org/en/site/forusers/download.html and download QGIS for your platform.
-![QGIS_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_08.png)
-2. On the next window click the link circled in red to begin the download.
-![QGIS_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_09.png)
-3. Locate the QGIS-2.16.dmg file, double-click to open. You will see the following files inside. 
-![QGIS_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_10_1.png)
-4. Before install, open and read _0 READ ME BEFORE INSTALLING.rtf_ to make sure your machine has the right setup  
-![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_11.png)
-5. Double-click or right click on _1 GDAL Complete.pkg_ to open and install the package. 
-![QGIS_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_12_1.png)
-6. Click OK when prompted.
-![QGIS_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_13.png)
-7. Follow the steps to install the software.
-![QGIS_6](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/install_Page_14.png)
-8. Repeat Steps 5 through 7 to install _2 NumPy.pkg_, _3 matplotlib.pkg_, and _4 Install QGIS.pkg_. 
+## Part 2: Installing RICOH THETA on a IOS
+1. Go to app store and search for RICOH THETA or RICOH THETA S depending on the camera model.
+![app_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/richo_theta_s_app.jpg)
+![app_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/richo_theta_app.jpg)
+2. Click on install.
+  
+## Part 3: Installing GoPro VR player on a Mac
+1. Go to http://www.kolor.com/gopro-vr-player/download/
+2. Click Download in red to begin the download
+![gopro_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_1.jpg)
+3. Locate and open the GoProVRPlayer_Mac_202_2016-09-09.dmg file, double-click to open the installer.  
+![gopro_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_2.jpg)
+4. Follow the steps to install the software.
+![gopro_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_3.png)
+![gopro_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_4.png)
+![gopro_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_5.png)
 
-
-## Part 3: Installing Adobe Illustrator on a Mac
+## Part 4: Installing Adobe Illustrator on a Mac
 1. Go to http://www.adobe.com/products/illustrator.html and click on _Free Trial_
 ![AI_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor.png)
 
