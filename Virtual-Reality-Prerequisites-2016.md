@@ -43,7 +43,7 @@ This tutorial will walk you through the installation of the following pieces of 
 2. Click Download in red to begin the download
 ![gopro_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_1.jpg)
 3. Locate and open the GoProVRPlayer_Mac_202_2016-09-09.dmg file, double-click to open the installer.  
-![gopro_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_2.jpg)
+![gopro_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_2.png)
 4. Follow the steps to install the software.
 ![gopro_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_3.png)
 ![gopro_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_4.png)
