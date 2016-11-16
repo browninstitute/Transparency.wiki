@@ -58,7 +58,7 @@ This tutorial will walk you through the installation of the following pieces of 
 
 ## Part 5: Installing Adobe Premiere on a Mac
 1. Go to http://www.adobe.com/products/premiere.html?promoid=KFOIK and click on _Free Trial_
-![Pr_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_1.png)
+![Pr_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_1.jpg)
 2. Sign in with your Adobe ID. Click Sign Up to create an Adobe ID, if you do not have an existing one.
 (_Please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please come see Michael Krisch 9am-12pm Tuesday-Thursday for assistance._) 
 ![Pr_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_3.png)
