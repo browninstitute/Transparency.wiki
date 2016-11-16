@@ -8,7 +8,7 @@ Brown Institute Transparency Workshop on Virtual Reality
 
 To participate in the workshop, you'll have to install some software on your computer and smartphone _prior to the workshop_. It'll probably take about an half hour to get everything set up.
 
-These instructions cover installation for Mac OS and Windows 10. 
+These instructions cover installation for Mac OS. 
 
 If you have any issues with this, don't hesitate to contact [David Riordan](mailto:david.riordan@columbia.edu), [Rosalie Yu](mailto:hy2514@columbia.edu), or [Michael Krisch](mkrisch@columbia.edu) for assistance.
 
