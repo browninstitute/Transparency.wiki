@@ -6,7 +6,7 @@ Brown Institute Transparency Workshop on Virtual Reality
 ### November 19, 10am-5pm
 
 
-To participate in the workshop, you'll have to install some software on your computer _prior to the workshop_. It'll probably take about an half hour to get everything set up.
+To participate in the workshop, you'll have to install some software on your computer and smartphone _prior to the workshop_. It'll probably take about an half hour to get everything set up.
 
 These instructions cover installation for Mac OS and Windows 10. 
 
