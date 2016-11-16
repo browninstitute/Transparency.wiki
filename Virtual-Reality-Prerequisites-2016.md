@@ -14,9 +14,10 @@ If you have any issues with this, don't hesitate to contact [David Riordan](mail
 
 # Overview
 This tutorial will walk you through the installation of the following pieces of software:
-* [RICOH THETA desktop app](https://theta360.com/en/support/download/) - RICOH THETA is a camera that shoots everything in 360 degrees. A spherical image or movie can be easily taken in one shot. The camera can be freely moved and viewed 360 degrees, and edited and shared. With Ricoh Theta desktop app you can view and share your footage.
+* [RICOH THETA desktop app](https://theta360.com/en/support/download/) - RICOH THETA is a camera that shoots everything in 360 degrees. A spherical image or movie can be easily taken in one shot. The camera can be freely moved and viewed 360 degrees, and edited and shared. With Ricoh Theta desktop app you can view, convert, and share your footage.
 * [RICOH THETA smartphone app](https://itunes.apple.com/us/app/id1023254741) - You can use Theta smartphone app to shoot, view and share images from your smartphone.
 * [GoPro VR player](http://www.kolor.com/gopro-vr-player/download/) - GoPro VR Player is a 360-degree video & photo player for desktop computers: watch 360° videos locally with professional playback features.
+* [Youtube 360 Video Metadata app](https://support.google.com/youtube/answer/6178631?hl=en) - YouTube supports uploading and playback of 360° spherical videos.  In order to upload a 360° video file, Your video file needs to include certain metadata for 360° playback to be enabled. Follow these instructions to install an app that will add the necessary metadata into a new file for you.
 * [Premiere](http://www.adobe.com/products/premiere.html?promoid=KFOIK) - Adobe Premiere is a paid application, although a free 1-week trial is available through Adobe. Typically, we focus our teaching around open-source tools. Unfortunately, open-source competitors fall short in a lot of the exercises we will take you through on Saturday. Adobe Illustrator is installed on the Journalism School's lab computers, so you can use what you learned even without buying Premiere for your laptop. So, prior to the workshop, please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please contact us.
 
 # Instructions for Mac   
@@ -48,15 +49,19 @@ This tutorial will walk you through the installation of the following pieces of 
 ![gopro_4](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_4.png)
 ![gopro_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/gopro_vr_player_5.png)
 
-## Part 4: Installing Adobe Illustrator on a Mac
+## Part 4: Installing Youtube 360 Video Metadata app on a Mac
+1. Go to https://support.google.com/youtube/answer/6178631?hl=en
+2. Expand _Step 2: Prepare for upload_, and click Download in red to begin the download
+![gopro_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Youtube_Metadata_app.jpg)
+3. Un-zip the file, then open the 360 Video Metadata app. If you're on a Mac, you may need to right-click the app and then click Open.  
+![gopro_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Youtube_Metadata_app_1.jpg)
+
+## Part 5: Installing Adobe Illustrator on a Mac
 1. Go to http://www.adobe.com/products/illustrator.html and click on _Free Trial_
 ![AI_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor.png)
-
 2. Locate and open the Illustrator_Installer.dmg file
 ![AI_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor_download.png)
-
 3. Double-click the app icon to install the application
-
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor1.png" width="400px" height="auto"><br>
 4. Sign in with your Adobe ID. Click Sign Up to create an Adobe ID, if you do not have an existing one. 
 (_Please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please come see Michael Krisch 9am-12pm Tuesday-Thursday for assistance._)
