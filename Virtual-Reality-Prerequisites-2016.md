@@ -56,15 +56,20 @@ This tutorial will walk you through the installation of the following pieces of 
 3. Un-zip the file, then open the 360 Video Metadata app.
 ![gopro_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Youtube_Metadata_app_1.jpg)
 
-## Part 5: Installing Adobe Illustrator on a Mac
-1. Go to http://www.adobe.com/products/illustrator.html and click on _Free Trial_
-![AI_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor.png)
-2. Locate and open the Illustrator_Installer.dmg file
-![AI_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor_download.png)
-3. Double-click the app icon to install the application
-<img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor1.png" width="400px" height="auto"><br>
-4. Sign in with your Adobe ID. Click Sign Up to create an Adobe ID, if you do not have an existing one. 
-(_Please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please come see Michael Krisch 9am-12pm Tuesday-Thursday for assistance._)
+## Part 5: Installing Adobe Premiere on a Mac
+1. Go to http://www.adobe.com/products/premiere.html?promoid=KFOIK and click on _Free Trial_
+![Pr_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_1.png)
+2. Sign in with your Adobe ID. Click Sign Up to create an Adobe ID, if you do not have an existing one.
+(_Please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please come see Michael Krisch 9am-12pm Tuesday-Thursday for assistance._) 
+![Pr_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_3.png)
+![Pr_3](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_2.png)
+3. Locate and launch the "CreativeCloudInstaller.dmg" file.
+<img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/cc_download_mac.jpg" width="400px" height="auto"><br>
+4. Double-click the Creative Cloud installer icon and follow the instructions.
+<img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/cc_installer_mac.jpg" width="400px" height="auto"><br>
+4. Install Premiere Pro. The Creative Cloud desktop app will open automatically. Once you sign in, Premiere Pro will download. 
+<img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/premiere_mac_en.jpg" width="400px" height="auto"><br>
+
 </br>
 <br>
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/mapping_workshop/Mapping_illustraor2.png" width="400px" height="auto">
