@@ -18,7 +18,7 @@ This tutorial will walk you through the installation of the following pieces of 
 * [RICOH THETA smartphone app](https://itunes.apple.com/us/app/id1023254741) - You can use the Theta smartphone app to shoot, view and share images from your smartphone.
 * [GoPro VR player](http://www.kolor.com/gopro-vr-player/download/) - GoPro VR Player is a 360-degree video & photo player for desktop computers: watch 360° videos locally with professional playback features.
 * [Youtube 360 Video Metadata app](https://support.google.com/youtube/answer/6178631?hl=en) - YouTube supports uploading and playback of 360° spherical videos. This app will add the necessary metadata into a file to enable upload and playback a 360° video file.
-* [Premiere](http://www.adobe.com/products/premiere.html?promoid=KFOIK) - Adobe Premiere is a paid application, although a free 1-week trial is available through Adobe. Typically, we focus our teaching around open-source tools. Unfortunately, open-source competitors fall short in a lot of the exercises we will take you through on Saturday. Adobe Illustrator is installed on the Journalism School's lab computers, so you can use what you learned even without buying Premiere for your laptop. So, prior to the workshop, please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please contact us.
+* [Premiere](http://www.adobe.com/products/premiere.html?promoid=KFOIK) - Adobe Premiere is a timeline-based video editing software application. Premiere is a paid application, although a free 1-week trial is available through Adobe. Adobe Premiere is installed on the Journalism School's lab computers, so you can use what you learned even without buying Premiere for your laptop. Prior to the workshop, please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please sign up with a different email address.
 
 # Instructions for Mac   
 ## Part 1: Installing Ricoh Theta desktop app on a Mac
@@ -61,7 +61,7 @@ This tutorial will walk you through the installation of the following pieces of 
 ![Pr_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_1.jpg)
 2. Sign in with your Adobe ID. Click Sign Up to create an Adobe ID, if you do not have an existing one.
 <br>
-(_Please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please come see Michael Krisch for assistance._) 
+(_Please sign-up for the 1-week trial. If you have already completed a 1-week trial with the Adobe Suite, please sign up with a different email address._) 
 ![Pr_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_3_.png)
 3. Locate and launch the "CreativeCloudInstaller.dmg" file.
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/cc_download_mac.jpg" width="400px" height="auto"><br>
