@@ -53,7 +53,7 @@ This tutorial will walk you through the installation of the following pieces of 
 1. Go to https://support.google.com/youtube/answer/6178631?hl=en
 2. Expand _Step 2: Prepare for upload_, and click Download in red to begin the download
 ![gopro_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Youtube_Metadata_app.jpg)
-3. Un-zip the file, then open the 360 Video Metadata app. If you're on a Mac, you may need to right-click the app and then click Open.  
+3. Un-zip the file, then open the 360 Video Metadata app.
 ![gopro_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Youtube_Metadata_app_1.jpg)
 
 ## Part 5: Installing Adobe Illustrator on a Mac
