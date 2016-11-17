@@ -19,7 +19,8 @@ This tutorial will walk you through the installation of the following pieces of 
 * [GoPro VR player](http://www.kolor.com/gopro-vr-player/download/) - GoPro VR Player is a 360-degree video & photo player for desktop computers: watch 360° videos locally with professional playback features.
 * [Youtube 360 Video Metadata app](https://support.google.com/youtube/answer/6178631?hl=en) - YouTube supports uploading and playback of 360° spherical videos. This app will add the necessary metadata into a file to enable upload and playback a 360° video file.
 * [Youtube app](https://www.youtube.com/yt/devices/) - YouTube app enables on-the-go HD videos and live streams.
-* [NYT VR app](http://www.nytimes.com/marketing/nytvr/) - Virtual Reality Stories from the NYTimes.
+* [NYT VR app](http://www.nytimes.com/marketing/nytvr/) - Virtual reality stories from the NYTimes.
+* [The Guardian 6x9 app](https://www.theguardian.com/world/ng-interactive/2016/apr/27/6x9-a-virtual-experience-of-solitary-confinement) - A virtual experience of solitary confinement.
 * [Adobe Premiere](http://www.adobe.com/products/premiere.html?promoid=KFOIK) - Adobe Premiere is a timeline-based video editing software application. Premiere is a paid application, although a free 1-week trial is available through Adobe. Adobe Premiere is installed on the Journalism School's lab computers, so you can use what you learned even without buying Premiere for your laptop. Prior to the workshop, please sign-up for the 1-week trial. _Don't worry if you have already completed a 1-week trial with the Adobe Suite, you can edit with other students in your group on one machine._
 
 # Instructions for Mac   
