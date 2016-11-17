@@ -63,8 +63,7 @@ This tutorial will walk you through the installation of the following pieces of 
 
 ## Part 6: Installing NYT VR app on a IOS
 1. Go to App Store and search for NYT VR. Click install.
-![app_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/nytvr_app.PNG)
-
+<img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/nytvr_app.PNG" width="400px" height="auto"><br>
 
 ## Part 7: Installing Adobe Premiere on a Mac
 1. Go to http://www.adobe.com/products/premiere.html?promoid=KFOIK and click on _Free Trial_
