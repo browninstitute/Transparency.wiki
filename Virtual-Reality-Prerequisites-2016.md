@@ -39,6 +39,7 @@ This tutorial will walk you through the installation of the following pieces of 
 1. Go to App Store and search for RICOH THETA or RICOH THETA S depending on your camera model. Click install.<br>
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/richo_theta_s_app_.jpg" width="400px" height="auto">
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/richo_theta_app_.jpg" width="400px" height="auto">
+2. For Android go to https://play.google.com/store/apps/details?id=com.theta360
 
 ## Part 3: Installing GoPro VR player on a Mac
 1. Go to http://www.kolor.com/gopro-vr-player/download/
