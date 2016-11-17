@@ -59,7 +59,7 @@ This tutorial will walk you through the installation of the following pieces of 
 
 ## Part 5: Installing Youtube app on a IOS
 1. Go to App Store and search for Youtube. Click install.
-![app_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/youtube_app.PNG)
+<img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/youtube_app.PNG" width="400px" height="auto"><br>
 
 ## Part 6: Installing NYT VR app on a IOS
 1. Go to App Store and search for NYT VR. Click install.
