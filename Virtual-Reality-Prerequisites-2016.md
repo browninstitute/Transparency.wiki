@@ -18,6 +18,8 @@ This tutorial will walk you through the installation of the following pieces of 
 * [RICOH THETA smartphone app](https://itunes.apple.com/us/app/id1023254741) - You can use the Theta smartphone app to shoot, view and share images from your smartphone.
 * [GoPro VR player](http://www.kolor.com/gopro-vr-player/download/) - GoPro VR Player is a 360-degree video & photo player for desktop computers: watch 360° videos locally with professional playback features.
 * [Youtube 360 Video Metadata app](https://support.google.com/youtube/answer/6178631?hl=en) - YouTube supports uploading and playback of 360° spherical videos. This app will add the necessary metadata into a file to enable upload and playback a 360° video file.
+* [Youtube app](https://www.youtube.com/yt/devices/) - YouTube app enables on-the-go HD videos and live streams.
+* [NYT VR app](http://www.nytimes.com/marketing/nytvr/) - Virtual Reality Stories from the NYTimes.
 * [Adobe Premiere](http://www.adobe.com/products/premiere.html?promoid=KFOIK) - Adobe Premiere is a timeline-based video editing software application. Premiere is a paid application, although a free 1-week trial is available through Adobe. Adobe Premiere is installed on the Journalism School's lab computers, so you can use what you learned even without buying Premiere for your laptop. Prior to the workshop, please sign-up for the 1-week trial. _Don't worry if you have already completed a 1-week trial with the Adobe Suite, you can edit with other students in your group on one machine._
 
 # Instructions for Mac   
@@ -33,7 +35,7 @@ This tutorial will walk you through the installation of the following pieces of 
 ![Theta_desktop_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Theta_desktop_5.png)
 
 ## Part 2: Installing RICOH THETA on a IOS
-1. Go to App Store and search for RICOH THETA or RICOH THETA S depending on your camera model. Click on install.
+1. Go to App Store and search for RICOH THETA or RICOH THETA S depending on your camera model. Click install.
 ![app_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/richo_theta_s_app_.jpg)
 ![app_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/richo_theta_app_.jpg)
   
@@ -55,7 +57,16 @@ This tutorial will walk you through the installation of the following pieces of 
 3. Un-zip the file, then open the 360 Video Metadata app.
 ![gopro_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Youtube_Metadata_app_1.jpg)
 
-## Part 5: Installing Adobe Premiere on a Mac
+## Part 5: Installing Youtube app on a IOS
+1. Go to App Store and search for Youtube. Click install.
+![app_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/youtube_app.PNG)
+
+## Part 6: Installing NYT VR app on a IOS
+1. Go to App Store and search for NYT VR. Click install.
+![app_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/nytvr_app.PNG)
+
+
+## Part 7: Installing Adobe Premiere on a Mac
 1. Go to http://www.adobe.com/products/premiere.html?promoid=KFOIK and click on _Free Trial_
 ![Pr_1](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Pr_1.jpg)
 2. Sign in with your Adobe ID. Click Sign Up to create an Adobe ID, if you do not have an existing one.
