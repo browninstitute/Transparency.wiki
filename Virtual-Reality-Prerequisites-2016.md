@@ -36,9 +36,8 @@ This tutorial will walk you through the installation of the following pieces of 
 ![Theta_desktop_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Theta_desktop_5.png)
 
 ## Part 2: Installing RICOH THETA on a IOS
-1. Go to App Store and search for _RICOH THETA_ or _RICOH THETA S_ depending on your camera model. Click install.<br>
+1. Go to App Store and search for _RICOH THETA S_. Click install.<br>
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/richo_theta_s_app_.jpg" width="400px" height="auto">
-<img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/richo_theta_app_.jpg" width="400px" height="auto">
 2. For Android go to https://play.google.com/store/apps/details?id=com.theta360
 
 ## Part 3: Installing GoPro VR player on a Mac
