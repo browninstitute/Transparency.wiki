@@ -58,15 +58,15 @@ This tutorial will walk you through the installation of the following pieces of 
 3. Un-zip the file, then open the 360 Video Metadata app.
 ![gopro_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Youtube_Metadata_app_1.jpg)
 
-## Part 5: Installing Youtube app on a IOS
+## Part 5: Installing Youtube app on an IOS
 1. Go to App Store and search for _Youtube_. Click install.
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/youtube_app.PNG" width="400px" height="auto"><br>
 
-## Part 6: Installing NYT VR app on a IOS
+## Part 6: Installing NYT VR app on an IOS
 1. Go to App Store and search for _NYT VR_. Click install.
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/nytvr_app.PNG" width="400px" height="auto"><br>
 
-## Part 7: Installing the Guardian 6x9 app on a IOS
+## Part 7: Installing the Guardian 6x9 app on an IOS
 1. Go to App Store and search for _6x9_. Click install.
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/6x9.jpg" width="400px" height="auto"><br>
 
