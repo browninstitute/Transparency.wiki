@@ -36,7 +36,7 @@ This tutorial will walk you through the installation of the following pieces of 
 ![Theta_desktop_5](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Theta_desktop_5.png)
 
 ## Part 2: Installing RICOH THETA S
-1. Go to App Store and search for _RICOH THETA S_. Click install.<br>
+1. Go to App Store and search for _RICOH THETA S_. Click get.<br>
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/richo_theta_s_app_.jpg" width="400px" height="auto">
 2. For Android go to https://play.google.com/store/apps/details?id=com.theta360
 
@@ -59,15 +59,15 @@ This tutorial will walk you through the installation of the following pieces of 
 ![gopro_2](https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/Youtube_Metadata_app_1.jpg)
 
 ## Part 5: Installing Youtube app on an IOS
-1. Go to App Store and search for _Youtube_. Click install.
+1. Go to App Store and search for _Youtube_. Click get.
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/youtube_app.PNG" width="400px" height="auto"><br>
 
 ## Part 6: Installing NYT VR app on an IOS
-1. Go to App Store and search for _NYT VR_. Click install.
+1. Go to App Store and search for _NYT VR_. Click get.
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/nytvr_app.PNG" width="400px" height="auto"><br>
 
 ## Part 7: Installing the Guardian 6x9 app on an IOS
-1. Go to App Store and search for _6x9_. Click install.
+1. Go to App Store and search for _6x9_. Click get.
 <img src="https://brown-institute-assets.s3.amazonaws.com/Images/transparency/VR_workshop/6x9.jpg" width="400px" height="auto"><br>
 
 ## Part 8: Installing Adobe Premiere on a Mac
